@@ -25,3 +25,7 @@ Caso queira rodar o projeto com suas credenciais de autenticação da API The Mo
 3.  Ao final do processo acesse a aba **Overview** e o token estará no campo **API Read Access Token**. 
 
 ![API Read Access Token](/files/tmdb-api-end.png "API Read Access Token")
+
+ 
+ 
+### Criar variável de ambiente para armazenar o Token
