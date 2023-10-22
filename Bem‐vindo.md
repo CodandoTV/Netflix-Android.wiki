@@ -4,7 +4,7 @@ Aqui, você encontrará informações sobre como criar um aplicativo para Androi
 
 Nosso objetivo é ajudar as pessoas que desejam aprender a desenvolver aplicativos para Android. Para isso, estamos gravando vídeos e escrevendo artigos que explicam o funcionamento de cada tecnologia utilizada no projeto.
 
-Nosso aplicativo será desenvolvido usando as mais recentes tecnologias Android, incluindo Kotlin, Jetpack Compose, Room, Hilt, e outras ferramentas. 
+Nosso aplicativo será desenvolvido usando as mais recentes tecnologias Android, incluindo Kotlin, Jetpack Compose, Room, Koin, e outras ferramentas. 
 
 Ao longo do processo de desenvolvimento, vamos compartilhar nossa experiência com você, discutindo cada tecnologia utilizada e suas vantagens e desvantagens. Também vamos fornecer dicas e truques para facilitar o desenvolvimento e garantir que o aplicativo seja o melhor possível.
 
